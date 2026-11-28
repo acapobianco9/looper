@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-28T17:24:23.275648-05:00",
-  "count": 168,
+  "updated": "2026-11-28T17:32:37.012604-05:00",
+  "count": 169,
   "settings": {
     "courses": [
       "bethpage",
@@ -448,6 +448,17 @@
       "players": 4,
       "price": 53.0,
       "url": "https://the-woods-at-cherry-creek.book.teeitup.golf/"
+    },
+    {
+      "course_key": "sunken_meadow",
+      "course": "Sunken Meadow State Park",
+      "date": "2026-11-29",
+      "time": "9:42a",
+      "when": "2026-11-29T09:42:00",
+      "holes": 18,
+      "players": 2,
+      "price": 33.0,
+      "url": "https://foreupsoftware.com/index.php/booking/19766/2437#teetimes"
     },
     {
       "course_key": "middle_island",
