@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-29T06:54:48.034411-05:00",
-  "count": 255,
+  "updated": "2026-11-29T07:05:01.364146-05:00",
+  "count": 256,
   "settings": {
     "courses": [
       "bethpage",
@@ -613,6 +613,17 @@
       "players": 2,
       "price": 56.0,
       "url": "https://smithtown-landing-country-club.book.teeitup.com"
+    },
+    {
+      "course_key": "montauk_downs",
+      "course": "Montauk Downs State Park Golf Course",
+      "date": "2026-11-29",
+      "time": "11:27a",
+      "when": "2026-11-29T11:27:00",
+      "holes": 18,
+      "players": 4,
+      "price": 60.0,
+      "url": "https://foreupsoftware.com/index.php/booking/19756/2436#teetimes"
     },
     {
       "course_key": "middle_island",
