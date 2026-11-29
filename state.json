@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-29T10:46:55.064716-05:00",
-  "count": 205,
+  "updated": "2026-11-29T10:54:44.366875-05:00",
+  "count": 201,
   "settings": {
     "courses": [
       "bethpage",
@@ -46,34 +46,12 @@
       "course_key": "montauk_downs",
       "course": "Montauk Downs State Park Golf Course",
       "date": "2026-11-29",
-      "time": "10:51a",
-      "when": "2026-11-29T10:51:00",
-      "holes": 18,
-      "players": 2,
-      "price": 60.0,
-      "url": "https://foreupsoftware.com/index.php/booking/19756/2436#teetimes"
-    },
-    {
-      "course_key": "montauk_downs",
-      "course": "Montauk Downs State Park Golf Course",
-      "date": "2026-11-29",
       "time": "11:00a",
       "when": "2026-11-29T11:00:00",
       "holes": 18,
       "players": 2,
       "price": 60.0,
       "url": "https://foreupsoftware.com/index.php/booking/19756/2436#teetimes"
-    },
-    {
-      "course_key": "middle_island",
-      "course": "Middle Island Country Club",
-      "date": "2026-11-29",
-      "time": "11:04a",
-      "when": "2026-11-29T11:04:00",
-      "holes": 18,
-      "players": 4,
-      "price": null,
-      "url": "https://middle-island-country-club.book.teeitup.golf/"
     },
     {
       "course_key": "middle_island",
@@ -96,17 +74,6 @@
       "players": 4,
       "price": null,
       "url": "https://middle-island-country-club.book.teeitup.golf/"
-    },
-    {
-      "course_key": "smithtown_landing",
-      "course": "Smithtown Landing Country Club",
-      "date": "2026-11-29",
-      "time": "11:20a",
-      "when": "2026-11-29T11:20:00",
-      "holes": 18,
-      "players": 2,
-      "price": 56.0,
-      "url": "https://smithtown-landing-country-club.book.teeitup.com"
     },
     {
       "course_key": "montauk_downs",
@@ -184,17 +151,6 @@
       "players": 4,
       "price": null,
       "url": "https://middle-island-country-club.book.teeitup.golf/"
-    },
-    {
-      "course_key": "montauk_downs",
-      "course": "Montauk Downs State Park Golf Course",
-      "date": "2026-11-29",
-      "time": "11:45a",
-      "when": "2026-11-29T11:45:00",
-      "holes": 18,
-      "players": 4,
-      "price": 60.0,
-      "url": "https://foreupsoftware.com/index.php/booking/19756/2436#teetimes"
     },
     {
       "course_key": "middle_island",
