@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-28T23:23:18.471587-05:00",
-  "count": 213,
+  "updated": "2026-11-28T23:31:26.004329-05:00",
+  "count": 212,
   "settings": {
     "courses": [
       "bethpage",
@@ -250,17 +250,6 @@
       "players": 4,
       "price": 53.0,
       "url": "https://the-woods-at-cherry-creek.book.teeitup.golf/"
-    },
-    {
-      "course_key": "montauk_downs",
-      "course": "Montauk Downs State Park Golf Course",
-      "date": "2026-11-29",
-      "time": "9:03a",
-      "when": "2026-11-29T09:03:00",
-      "holes": 18,
-      "players": 2,
-      "price": 60.0,
-      "url": "https://foreupsoftware.com/index.php/booking/19756/2436#teetimes"
     },
     {
       "course_key": "middle_island",
