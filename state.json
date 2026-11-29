@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-29T14:00:20.917965-05:00",
-  "count": 183,
+  "updated": "2026-11-29T14:12:02.259926-05:00",
+  "count": 182,
   "settings": {
     "courses": [
       "bethpage",
@@ -591,17 +591,6 @@
       "players": 4,
       "price": null,
       "url": "https://foreupsoftware.com/index.php/booking/19107/959#teetimes"
-    },
-    {
-      "course_key": "rock_hill",
-      "course": "Rock Hill Golf & Country Club",
-      "date": "2026-12-05",
-      "time": "10:50a",
-      "when": "2026-12-05T10:50:00",
-      "holes": 18,
-      "players": 4,
-      "price": null,
-      "url": "https://foreupsoftware.com/index.php/booking/20662/5270#teetimes"
     },
     {
       "course_key": "middle_island",
