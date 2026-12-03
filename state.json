@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-03T16:30:30.734076-05:00",
-  "count": 163,
+  "updated": "2026-12-03T16:42:17.778359-05:00",
+  "count": 162,
   "settings": {
     "courses": [
       "bethpage",
@@ -679,17 +679,6 @@
       "players": 4,
       "price": 53.0,
       "url": "https://the-woods-at-cherry-creek.book.teeitup.golf/"
-    },
-    {
-      "course_key": "middle_island",
-      "course": "Middle Island Country Club",
-      "date": "2026-12-05",
-      "time": "11:44a",
-      "when": "2026-12-05T11:44:00",
-      "holes": 18,
-      "players": 4,
-      "price": null,
-      "url": "https://middle-island-country-club.book.teeitup.golf/"
     },
     {
       "course_key": "holbrook",
