@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-03T07:35:10.333989-05:00",
-  "count": 169,
+  "updated": "2026-12-03T07:54:44.314147-05:00",
+  "count": 168,
   "settings": {
     "courses": [
       "bethpage",
@@ -448,17 +448,6 @@
       "players": 4,
       "price": 53.0,
       "url": "https://the-woods-at-cherry-creek.book.teeitup.golf/"
-    },
-    {
-      "course_key": "holbrook",
-      "course": "Holbrook Country Club",
-      "date": "2026-12-05",
-      "time": "10:10a",
-      "when": "2026-12-05T10:10:00",
-      "holes": 18,
-      "players": 2,
-      "price": null,
-      "url": "https://foreupsoftware.com/index.php/booking/19107/959#teetimes"
     },
     {
       "course_key": "montauk_downs",
