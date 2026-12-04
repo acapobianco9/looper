@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-04T17:14:20.487416-05:00",
-  "count": 135,
+  "updated": "2026-12-04T17:23:42.629914-05:00",
+  "count": 134,
   "settings": {
     "courses": [
       "bethpage",
@@ -723,17 +723,6 @@
       "players": 4,
       "price": 53.0,
       "url": "https://the-woods-at-cherry-creek.book.teeitup.golf/"
-    },
-    {
-      "course_key": "tall_grass",
-      "course": "Hominy Hill Golf Course",
-      "date": "2026-12-06",
-      "time": "9:30a",
-      "when": "2026-12-06T09:30:00",
-      "holes": 18,
-      "players": 4,
-      "price": 79.0,
-      "url": "https://foreupsoftware.com/index.php/booking/20290/3782#teetimes"
     },
     {
       "course_key": "montauk_downs",
