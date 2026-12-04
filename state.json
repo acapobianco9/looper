@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T12:34:16.330244-05:00",
+  "updated": "2026-12-04T12:42:34.593510-05:00",
   "count": 129,
   "settings": {
     "courses": [
@@ -923,6 +923,17 @@
       "url": "https://middle-island-country-club.book.teeitup.golf/"
     },
     {
+      "course_key": "tall_grass",
+      "course": "Hominy Hill Golf Course",
+      "date": "2026-12-06",
+      "time": "10:33a",
+      "when": "2026-12-06T10:33:00",
+      "holes": 18,
+      "players": 4,
+      "price": 79.0,
+      "url": "https://foreupsoftware.com/index.php/booking/20290/3782#teetimes"
+    },
+    {
       "course_key": "montauk_downs",
       "course": "Montauk Downs State Park Golf Course",
       "date": "2026-12-06",
@@ -1020,17 +1031,6 @@
       "players": 4,
       "price": null,
       "url": "https://foreupsoftware.com/index.php/booking/19107/959#teetimes"
-    },
-    {
-      "course_key": "tall_grass",
-      "course": "Hominy Hill Golf Course",
-      "date": "2026-12-06",
-      "time": "11:00a",
-      "when": "2026-12-06T11:00:00",
-      "holes": 18,
-      "players": 2,
-      "price": 79.0,
-      "url": "https://foreupsoftware.com/index.php/booking/20290/3782#teetimes"
     },
     {
       "course_key": "montauk_downs",
