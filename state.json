@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-04T18:40:44.682946-05:00",
-  "count": 133,
+  "updated": "2026-12-04T18:49:01.930327-05:00",
+  "count": 131,
   "settings": {
     "courses": [
       "bethpage",
@@ -307,17 +307,6 @@
       "url": "https://the-woods-at-cherry-creek.book.teeitup.golf/"
     },
     {
-      "course_key": "middle_island",
-      "course": "Middle Island Country Club",
-      "date": "2026-12-05",
-      "time": "11:04a",
-      "when": "2026-12-05T11:04:00",
-      "holes": 18,
-      "players": 2,
-      "price": null,
-      "url": "https://middle-island-country-club.book.teeitup.golf/"
-    },
-    {
       "course_key": "cherry_creek",
       "course": "Cherry Creek Golf Links (Riverhead)",
       "date": "2026-12-05",
@@ -371,17 +360,6 @@
       "players": 4,
       "price": 53.0,
       "url": "https://the-woods-at-cherry-creek.book.teeitup.golf/"
-    },
-    {
-      "course_key": "middle_island",
-      "course": "Middle Island Country Club",
-      "date": "2026-12-05",
-      "time": "11:36a",
-      "when": "2026-12-05T11:36:00",
-      "holes": 18,
-      "players": 4,
-      "price": null,
-      "url": "https://middle-island-country-club.book.teeitup.golf/"
     },
     {
       "course_key": "cherry_creek",
