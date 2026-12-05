@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-05T11:57:01.811752-05:00",
-  "count": 181,
+  "updated": "2026-12-05T12:08:16.271849-05:00",
+  "count": 182,
   "settings": {
     "courses": [
       "bethpage",
@@ -1141,6 +1141,17 @@
       "players": 4,
       "price": 53.0,
       "url": "https://the-woods-at-cherry-creek.book.teeitup.golf/"
+    },
+    {
+      "course_key": "crab_meadow",
+      "course": "Crab Meadow Golf Course",
+      "date": "2026-12-06",
+      "time": "12:00p",
+      "when": "2026-12-06T12:00:00",
+      "holes": 18,
+      "players": 4,
+      "price": 37.0,
+      "url": "https://foreupsoftware.com/index.php/booking/21593/8314#teetimes"
     },
     {
       "course_key": "holbrook",
