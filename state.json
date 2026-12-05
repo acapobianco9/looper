@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-05T18:20:31.546851-05:00",
-  "count": 174,
+  "updated": "2026-12-05T18:28:36.486143-05:00",
+  "count": 175,
   "settings": {
     "courses": [
       "bethpage",
@@ -448,6 +448,17 @@
       "players": 4,
       "price": null,
       "url": "https://foreupsoftware.com/index.php/booking/19107/959#teetimes"
+    },
+    {
+      "course_key": "sunken_meadow",
+      "course": "Sunken Meadow State Park",
+      "date": "2026-12-06",
+      "time": "9:42a",
+      "when": "2026-12-06T09:42:00",
+      "holes": 18,
+      "players": 2,
+      "price": 33.0,
+      "url": "https://foreupsoftware.com/index.php/booking/19766/2437#teetimes"
     },
     {
       "course_key": "cherry_creek",
