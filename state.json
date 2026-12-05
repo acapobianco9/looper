@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-05T16:08:04.902295-05:00",
-  "count": 179,
+  "updated": "2026-12-05T16:16:09.507656-05:00",
+  "count": 180,
   "settings": {
     "courses": [
       "bethpage",
@@ -338,6 +338,17 @@
       "players": 4,
       "price": null,
       "url": "https://middle-island-country-club.book.teeitup.golf/"
+    },
+    {
+      "course_key": "montauk_downs",
+      "course": "Montauk Downs State Park Golf Course",
+      "date": "2026-12-06",
+      "time": "9:21a",
+      "when": "2026-12-06T09:21:00",
+      "holes": 18,
+      "players": 4,
+      "price": 60.0,
+      "url": "https://foreupsoftware.com/index.php/booking/19756/2436#teetimes"
     },
     {
       "course_key": "middle_island",
