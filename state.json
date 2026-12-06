@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-06T12:59:56.102588-05:00",
-  "count": 134,
+  "updated": "2026-12-06T13:15:43.286158-05:00",
+  "count": 133,
   "settings": {
     "courses": [
       "bethpage",
@@ -951,7 +951,7 @@
       "time": "8:50a",
       "when": "2026-12-13T08:50:00",
       "holes": 18,
-      "players": 4,
+      "players": 2,
       "price": null,
       "url": "https://foreupsoftware.com/index.php/booking/19107/959#teetimes"
     },
@@ -1064,17 +1064,6 @@
       "players": 4,
       "price": null,
       "url": "https://middle-island-country-club.book.teeitup.golf/"
-    },
-    {
-      "course_key": "rock_hill",
-      "course": "Rock Hill Golf & Country Club",
-      "date": "2026-12-13",
-      "time": "9:50a",
-      "when": "2026-12-13T09:50:00",
-      "holes": 18,
-      "players": 4,
-      "price": null,
-      "url": "https://foreupsoftware.com/index.php/booking/20662/5270#teetimes"
     },
     {
       "course_key": "middle_island",
@@ -1248,7 +1237,7 @@
       "time": "11:06a",
       "when": "2026-12-13T11:06:00",
       "holes": 18,
-      "players": 4,
+      "players": 2,
       "price": 57.0,
       "url": "https://stonebridge-golf-links-and-country-club.book.teeitup.golf/"
     },
