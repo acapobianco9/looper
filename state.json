@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-06T23:50:32.328843-05:00",
-  "count": 110,
+  "updated": "2026-12-06T23:58:54.228652-05:00",
+  "count": 109,
   "settings": {
     "courses": [
       "bethpage",
@@ -1053,17 +1053,6 @@
       "players": 4,
       "price": null,
       "url": "https://foreupsoftware.com/index.php/booking/20662/5270#teetimes"
-    },
-    {
-      "course_key": "stonebridge",
-      "course": "Stonebridge Golf Links & CC (Smithtown)",
-      "date": "2026-12-13",
-      "time": "11:24a",
-      "when": "2026-12-13T11:24:00",
-      "holes": 18,
-      "players": 4,
-      "price": 57.0,
-      "url": "https://stonebridge-golf-links-and-country-club.book.teeitup.golf/"
     },
     {
       "course_key": "middle_island",
