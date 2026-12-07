@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-07T14:12:13.864866-05:00",
-  "count": 105,
+  "updated": "2026-12-07T14:45:20.106612-05:00",
+  "count": 104,
   "settings": {
     "courses": [
       "bethpage",
@@ -987,17 +987,6 @@
       "players": 4,
       "price": 56.0,
       "url": "https://smithtown-landing-country-club.book.teeitup.com"
-    },
-    {
-      "course_key": "holbrook",
-      "course": "Holbrook Country Club",
-      "date": "2026-12-13",
-      "time": "11:30a",
-      "when": "2026-12-13T11:30:00",
-      "holes": 18,
-      "players": 4,
-      "price": null,
-      "url": "https://foreupsoftware.com/index.php/booking/19107/959#teetimes"
     },
     {
       "course_key": "rock_hill",
