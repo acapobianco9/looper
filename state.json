@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-08T08:40:03.347195-05:00",
-  "count": 107,
+  "updated": "2026-12-08T08:48:20.483424-05:00",
+  "count": 106,
   "settings": {
     "courses": [
       "bethpage",
@@ -1020,17 +1020,6 @@
       "players": 2,
       "price": 56.0,
       "url": "https://smithtown-landing-country-club.book.teeitup.com"
-    },
-    {
-      "course_key": "rock_hill",
-      "course": "Rock Hill Golf & Country Club",
-      "date": "2026-12-13",
-      "time": "11:30a",
-      "when": "2026-12-13T11:30:00",
-      "holes": 18,
-      "players": 4,
-      "price": null,
-      "url": "https://foreupsoftware.com/index.php/booking/20662/5270#teetimes"
     },
     {
       "course_key": "stonebridge",
