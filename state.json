@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-09T12:57:31.673513-05:00",
-  "count": 94,
+  "updated": "2026-12-09T13:16:19.278292-05:00",
+  "count": 93,
   "settings": {
     "courses": [
       "bethpage",
@@ -390,7 +390,7 @@
       "time": "11:10a",
       "when": "2026-12-12T11:10:00",
       "holes": 18,
-      "players": 4,
+      "players": 2,
       "price": null,
       "url": "https://foreupsoftware.com/index.php/booking/19107/959#teetimes"
     },
@@ -1053,17 +1053,6 @@
       "players": 4,
       "price": null,
       "url": "https://foreupsoftware.com/index.php/booking/20662/5270#teetimes"
-    },
-    {
-      "course_key": "smithtown_landing",
-      "course": "Smithtown Landing Country Club",
-      "date": "2026-12-13",
-      "time": "12:00p",
-      "when": "2026-12-13T12:00:00",
-      "holes": 18,
-      "players": 4,
-      "price": 56.0,
-      "url": "https://smithtown-landing-country-club.book.teeitup.com"
     },
     {
       "course_key": "stonebridge",
