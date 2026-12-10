@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-10T06:48:09.512592-05:00",
-  "count": 91,
+  "updated": "2026-12-10T06:56:40.424572-05:00",
+  "count": 92,
   "settings": {
     "courses": [
       "bethpage",
@@ -954,6 +954,17 @@
       "players": 4,
       "price": 60.0,
       "url": "https://foreupsoftware.com/index.php/booking/19756/2436#teetimes"
+    },
+    {
+      "course_key": "smithtown_landing",
+      "course": "Smithtown Landing Country Club",
+      "date": "2026-12-13",
+      "time": "11:36a",
+      "when": "2026-12-13T11:36:00",
+      "holes": 18,
+      "players": 2,
+      "price": 56.0,
+      "url": "https://smithtown-landing-country-club.book.teeitup.com"
     },
     {
       "course_key": "middle_island",
