@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-11T14:42:53.327091-05:00",
-  "count": 84,
+  "updated": "2026-12-11T14:51:55.936755-05:00",
+  "count": 83,
   "settings": {
     "courses": [
       "bethpage",
@@ -635,17 +635,6 @@
       "players": 4,
       "price": null,
       "url": "https://middle-island-country-club.book.teeitup.golf/"
-    },
-    {
-      "course_key": "smithtown_landing",
-      "course": "Smithtown Landing Country Club",
-      "date": "2026-12-12",
-      "time": "11:52a",
-      "when": "2026-12-12T11:52:00",
-      "holes": 18,
-      "players": 4,
-      "price": 56.0,
-      "url": "https://smithtown-landing-country-club.book.teeitup.com"
     },
     {
       "course_key": "holbrook",
