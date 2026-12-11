@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-11T06:34:24.991020-05:00",
-  "count": 87,
+  "updated": "2026-12-11T06:42:40.589521-05:00",
+  "count": 86,
   "settings": {
     "courses": [
       "bethpage",
@@ -706,17 +706,6 @@
       "course_key": "middle_island",
       "course": "Middle Island Country Club",
       "date": "2026-12-13",
-      "time": "8:00a",
-      "when": "2026-12-13T08:00:00",
-      "holes": 18,
-      "players": 4,
-      "price": null,
-      "url": "https://middle-island-country-club.book.teeitup.golf/"
-    },
-    {
-      "course_key": "middle_island",
-      "course": "Middle Island Country Club",
-      "date": "2026-12-13",
       "time": "8:08a",
       "when": "2026-12-13T08:08:00",
       "holes": 18,
@@ -764,7 +753,7 @@
       "time": "8:40a",
       "when": "2026-12-13T08:40:00",
       "holes": 18,
-      "players": 4,
+      "players": 2,
       "price": null,
       "url": "https://foreupsoftware.com/index.php/booking/19107/959#teetimes"
     },
@@ -833,17 +822,6 @@
       "players": 4,
       "price": null,
       "url": "https://middle-island-country-club.book.teeitup.golf/"
-    },
-    {
-      "course_key": "montauk_downs",
-      "course": "Montauk Downs State Park Golf Course",
-      "date": "2026-12-13",
-      "time": "9:39a",
-      "when": "2026-12-13T09:39:00",
-      "holes": 18,
-      "players": 2,
-      "price": 60.0,
-      "url": "https://foreupsoftware.com/index.php/booking/19756/2436#teetimes"
     },
     {
       "course_key": "middle_island",
@@ -943,6 +921,17 @@
       "players": 4,
       "price": null,
       "url": "https://middle-island-country-club.book.teeitup.golf/"
+    },
+    {
+      "course_key": "montauk_downs",
+      "course": "Montauk Downs State Park Golf Course",
+      "date": "2026-12-13",
+      "time": "11:36a",
+      "when": "2026-12-13T11:36:00",
+      "holes": 18,
+      "players": 4,
+      "price": 60.0,
+      "url": "https://foreupsoftware.com/index.php/booking/19756/2436#teetimes"
     },
     {
       "course_key": "middle_island",
