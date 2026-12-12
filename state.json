@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-11T20:20:54.053794-05:00",
-  "count": 121,
+  "updated": "2026-12-11T20:33:23.109590-05:00",
+  "count": 122,
   "settings": {
     "courses": [
       "bethpage",
@@ -866,6 +866,17 @@
       "players": 4,
       "price": null,
       "url": "https://middle-island-country-club.book.teeitup.golf/"
+    },
+    {
+      "course_key": "holbrook",
+      "course": "Holbrook Country Club",
+      "date": "2026-12-13",
+      "time": "10:50a",
+      "when": "2026-12-13T10:50:00",
+      "holes": 18,
+      "players": 4,
+      "price": null,
+      "url": "https://foreupsoftware.com/index.php/booking/19107/959#teetimes"
     },
     {
       "course_key": "middle_island",
