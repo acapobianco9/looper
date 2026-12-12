@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-12T07:36:47.724503-05:00",
-  "count": 160,
+  "updated": "2026-12-12T07:48:10.220163-05:00",
+  "count": 157,
   "settings": {
     "courses": [
       "bethpage",
@@ -42,28 +42,6 @@
     }
   },
   "open": [
-    {
-      "course_key": "middle_island",
-      "course": "Middle Island Country Club",
-      "date": "2026-12-12",
-      "time": "7:52a",
-      "when": "2026-12-12T07:52:00",
-      "holes": 18,
-      "players": 4,
-      "price": null,
-      "url": "https://middle-island-country-club.book.teeitup.golf/"
-    },
-    {
-      "course_key": "middle_island",
-      "course": "Middle Island Country Club",
-      "date": "2026-12-12",
-      "time": "8:00a",
-      "when": "2026-12-12T08:00:00",
-      "holes": 18,
-      "players": 4,
-      "price": null,
-      "url": "https://middle-island-country-club.book.teeitup.golf/"
-    },
     {
       "course_key": "montauk_downs",
       "course": "Montauk Downs State Park Golf Course",
@@ -118,17 +96,6 @@
       "players": 4,
       "price": 60.0,
       "url": "https://foreupsoftware.com/index.php/booking/19756/2436#teetimes"
-    },
-    {
-      "course_key": "holbrook",
-      "course": "Holbrook Country Club",
-      "date": "2026-12-12",
-      "time": "8:20a",
-      "when": "2026-12-12T08:20:00",
-      "holes": 18,
-      "players": 4,
-      "price": null,
-      "url": "https://foreupsoftware.com/index.php/booking/19107/959#teetimes"
     },
     {
       "course_key": "middle_island",
