@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-13T10:15:06.017939-05:00",
-  "count": 135,
+  "updated": "2026-12-13T10:26:27.818950-05:00",
+  "count": 137,
   "settings": {
     "courses": [
       "bethpage",
@@ -57,6 +57,17 @@
       "course_key": "montauk_downs",
       "course": "Montauk Downs State Park Golf Course",
       "date": "2026-12-13",
+      "time": "10:51a",
+      "when": "2026-12-13T10:51:00",
+      "holes": 18,
+      "players": 4,
+      "price": 60.0,
+      "url": "https://foreupsoftware.com/index.php/booking/19756/2436#teetimes"
+    },
+    {
+      "course_key": "montauk_downs",
+      "course": "Montauk Downs State Park Golf Course",
+      "date": "2026-12-13",
       "time": "11:27a",
       "when": "2026-12-13T11:27:00",
       "holes": 18,
@@ -76,15 +87,15 @@
       "url": "https://foreupsoftware.com/index.php/booking/19756/2436#teetimes"
     },
     {
-      "course_key": "middle_island",
-      "course": "Middle Island Country Club",
+      "course_key": "montauk_downs",
+      "course": "Montauk Downs State Park Golf Course",
       "date": "2026-12-13",
-      "time": "11:44a",
-      "when": "2026-12-13T11:44:00",
+      "time": "11:45a",
+      "when": "2026-12-13T11:45:00",
       "holes": 18,
       "players": 4,
-      "price": null,
-      "url": "https://middle-island-country-club.book.teeitup.golf/"
+      "price": 60.0,
+      "url": "https://foreupsoftware.com/index.php/booking/19756/2436#teetimes"
     },
     {
       "course_key": "middle_island",
@@ -96,6 +107,17 @@
       "players": 4,
       "price": null,
       "url": "https://middle-island-country-club.book.teeitup.golf/"
+    },
+    {
+      "course_key": "montauk_downs",
+      "course": "Montauk Downs State Park Golf Course",
+      "date": "2026-12-13",
+      "time": "11:54a",
+      "when": "2026-12-13T11:54:00",
+      "holes": 18,
+      "players": 4,
+      "price": 60.0,
+      "url": "https://foreupsoftware.com/index.php/booking/19756/2436#teetimes"
     },
     {
       "course_key": "middle_island",
