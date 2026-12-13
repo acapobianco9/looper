@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-12T18:51:58.973917-05:00",
-  "count": 88,
+  "updated": "2026-12-12T19:00:00.200476-05:00",
+  "count": 86,
   "settings": {
     "courses": [
       "bethpage",
@@ -175,17 +175,6 @@
       "url": "https://foreupsoftware.com/index.php/booking/19766/2437#teetimes"
     },
     {
-      "course_key": "rock_hill",
-      "course": "Rock Hill Golf & Country Club",
-      "date": "2026-12-13",
-      "time": "9:10a",
-      "when": "2026-12-13T09:10:00",
-      "holes": 18,
-      "players": 4,
-      "price": null,
-      "url": "https://foreupsoftware.com/index.php/booking/20662/5270#teetimes"
-    },
-    {
       "course_key": "middle_island",
       "course": "Middle Island Country Club",
       "date": "2026-12-13",
@@ -215,17 +204,6 @@
       "when": "2026-12-13T10:56:00",
       "holes": 18,
       "players": 2,
-      "price": null,
-      "url": "https://middle-island-country-club.book.teeitup.golf/"
-    },
-    {
-      "course_key": "middle_island",
-      "course": "Middle Island Country Club",
-      "date": "2026-12-13",
-      "time": "11:12a",
-      "when": "2026-12-13T11:12:00",
-      "holes": 18,
-      "players": 4,
       "price": null,
       "url": "https://middle-island-country-club.book.teeitup.golf/"
     },
@@ -808,7 +786,7 @@
       "time": "11:10a",
       "when": "2026-12-19T11:10:00",
       "holes": 18,
-      "players": 4,
+      "players": 2,
       "price": null,
       "url": "https://foreupsoftware.com/index.php/booking/20662/5270#teetimes"
     },
