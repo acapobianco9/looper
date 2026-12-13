@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-12T21:21:10.828432-05:00",
-  "count": 117,
+  "updated": "2026-12-12T21:37:15.232155-05:00",
+  "count": 119,
   "settings": {
     "courses": [
       "bethpage",
@@ -153,6 +153,17 @@
       "url": "https://middle-island-country-club.book.teeitup.golf/"
     },
     {
+      "course_key": "holbrook",
+      "course": "Holbrook Country Club",
+      "date": "2026-12-13",
+      "time": "9:20a",
+      "when": "2026-12-13T09:20:00",
+      "holes": 18,
+      "players": 2,
+      "price": null,
+      "url": "https://foreupsoftware.com/index.php/booking/19107/959#teetimes"
+    },
+    {
       "course_key": "middle_island",
       "course": "Middle Island Country Club",
       "date": "2026-12-13",
@@ -173,6 +184,17 @@
       "players": 2,
       "price": 60.0,
       "url": "https://foreupsoftware.com/index.php/booking/19756/2436#teetimes"
+    },
+    {
+      "course_key": "sunken_meadow",
+      "course": "Sunken Meadow State Park",
+      "date": "2026-12-13",
+      "time": "10:54a",
+      "when": "2026-12-13T10:54:00",
+      "holes": 18,
+      "players": 2,
+      "price": 33.0,
+      "url": "https://foreupsoftware.com/index.php/booking/19766/2437#teetimes"
     },
     {
       "course_key": "middle_island",
