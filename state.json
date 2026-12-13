@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-13T17:46:55.565171-05:00",
-  "count": 126,
+  "updated": "2026-12-13T17:54:45.736608-05:00",
+  "count": 125,
   "settings": {
     "courses": [
       "bethpage",
@@ -470,17 +470,6 @@
       "players": 4,
       "price": 56.0,
       "url": "https://smithtown-landing-country-club.book.teeitup.com"
-    },
-    {
-      "course_key": "stonebridge",
-      "course": "Stonebridge Golf Links & CC (Smithtown)",
-      "date": "2026-12-19",
-      "time": "11:06a",
-      "when": "2026-12-19T11:06:00",
-      "holes": 18,
-      "players": 4,
-      "price": 57.0,
-      "url": "https://stonebridge-golf-links-and-country-club.book.teeitup.golf/"
     },
     {
       "course_key": "rock_hill",
