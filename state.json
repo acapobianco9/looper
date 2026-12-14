@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-14T00:19:13.789586-05:00",
-  "count": 117,
+  "updated": "2026-12-14T00:34:43.467684-05:00",
+  "count": 116,
   "settings": {
     "courses": [
       "bethpage",
@@ -1011,17 +1011,6 @@
       "url": "https://foreupsoftware.com/index.php/booking/20662/5270#teetimes"
     },
     {
-      "course_key": "smithtown_landing",
-      "course": "Smithtown Landing Country Club",
-      "date": "2026-12-20",
-      "time": "11:00a",
-      "when": "2026-12-20T11:00:00",
-      "holes": 18,
-      "players": 4,
-      "price": 56.0,
-      "url": "https://smithtown-landing-country-club.book.teeitup.com"
-    },
-    {
       "course_key": "middle_island",
       "course": "Middle Island Country Club",
       "date": "2026-12-20",
@@ -1042,17 +1031,6 @@
       "players": 4,
       "price": 57.0,
       "url": "https://stonebridge-golf-links-and-country-club.book.teeitup.golf/"
-    },
-    {
-      "course_key": "smithtown_landing",
-      "course": "Smithtown Landing Country Club",
-      "date": "2026-12-20",
-      "time": "11:08a",
-      "when": "2026-12-20T11:08:00",
-      "holes": 18,
-      "players": 4,
-      "price": 56.0,
-      "url": "https://smithtown-landing-country-club.book.teeitup.com"
     },
     {
       "course_key": "rock_hill",
@@ -1077,6 +1055,17 @@
       "url": "https://middle-island-country-club.book.teeitup.golf/"
     },
     {
+      "course_key": "smithtown_landing",
+      "course": "Smithtown Landing Country Club",
+      "date": "2026-12-20",
+      "time": "11:12a",
+      "when": "2026-12-20T11:12:00",
+      "holes": 18,
+      "players": 4,
+      "price": 56.0,
+      "url": "https://smithtown-landing-country-club.book.teeitup.com"
+    },
+    {
       "course_key": "stonebridge",
       "course": "Stonebridge Golf Links & CC (Smithtown)",
       "date": "2026-12-20",
@@ -1086,17 +1075,6 @@
       "players": 4,
       "price": 57.0,
       "url": "https://stonebridge-golf-links-and-country-club.book.teeitup.golf/"
-    },
-    {
-      "course_key": "smithtown_landing",
-      "course": "Smithtown Landing Country Club",
-      "date": "2026-12-20",
-      "time": "11:16a",
-      "when": "2026-12-20T11:16:00",
-      "holes": 18,
-      "players": 4,
-      "price": 56.0,
-      "url": "https://smithtown-landing-country-club.book.teeitup.com"
     },
     {
       "course_key": "middle_island",
@@ -1124,8 +1102,8 @@
       "course_key": "smithtown_landing",
       "course": "Smithtown Landing Country Club",
       "date": "2026-12-20",
-      "time": "11:24a",
-      "when": "2026-12-20T11:24:00",
+      "time": "11:20a",
+      "when": "2026-12-20T11:20:00",
       "holes": 18,
       "players": 4,
       "price": 56.0,
@@ -1154,6 +1132,17 @@
       "url": "https://middle-island-country-club.book.teeitup.golf/"
     },
     {
+      "course_key": "smithtown_landing",
+      "course": "Smithtown Landing Country Club",
+      "date": "2026-12-20",
+      "time": "11:28a",
+      "when": "2026-12-20T11:28:00",
+      "holes": 18,
+      "players": 4,
+      "price": 56.0,
+      "url": "https://smithtown-landing-country-club.book.teeitup.com"
+    },
+    {
       "course_key": "rock_hill",
       "course": "Rock Hill Golf & Country Club",
       "date": "2026-12-20",
@@ -1163,17 +1152,6 @@
       "players": 4,
       "price": null,
       "url": "https://foreupsoftware.com/index.php/booking/20662/5270#teetimes"
-    },
-    {
-      "course_key": "smithtown_landing",
-      "course": "Smithtown Landing Country Club",
-      "date": "2026-12-20",
-      "time": "11:32a",
-      "when": "2026-12-20T11:32:00",
-      "holes": 18,
-      "players": 4,
-      "price": 56.0,
-      "url": "https://smithtown-landing-country-club.book.teeitup.com"
     },
     {
       "course_key": "stonebridge",
@@ -1198,6 +1176,17 @@
       "url": "https://middle-island-country-club.book.teeitup.golf/"
     },
     {
+      "course_key": "smithtown_landing",
+      "course": "Smithtown Landing Country Club",
+      "date": "2026-12-20",
+      "time": "11:36a",
+      "when": "2026-12-20T11:36:00",
+      "holes": 18,
+      "players": 4,
+      "price": 56.0,
+      "url": "https://smithtown-landing-country-club.book.teeitup.com"
+    },
+    {
       "course_key": "rock_hill",
       "course": "Rock Hill Golf & Country Club",
       "date": "2026-12-20",
@@ -1207,17 +1196,6 @@
       "players": 4,
       "price": null,
       "url": "https://foreupsoftware.com/index.php/booking/20662/5270#teetimes"
-    },
-    {
-      "course_key": "smithtown_landing",
-      "course": "Smithtown Landing Country Club",
-      "date": "2026-12-20",
-      "time": "11:40a",
-      "when": "2026-12-20T11:40:00",
-      "holes": 18,
-      "players": 4,
-      "price": 56.0,
-      "url": "https://smithtown-landing-country-club.book.teeitup.com"
     },
     {
       "course_key": "stonebridge",
@@ -1245,8 +1223,8 @@
       "course_key": "smithtown_landing",
       "course": "Smithtown Landing Country Club",
       "date": "2026-12-20",
-      "time": "11:48a",
-      "when": "2026-12-20T11:48:00",
+      "time": "11:44a",
+      "when": "2026-12-20T11:44:00",
       "holes": 18,
       "players": 4,
       "price": 56.0,
@@ -1289,8 +1267,8 @@
       "course_key": "smithtown_landing",
       "course": "Smithtown Landing Country Club",
       "date": "2026-12-20",
-      "time": "11:56a",
-      "when": "2026-12-20T11:56:00",
+      "time": "11:52a",
+      "when": "2026-12-20T11:52:00",
       "holes": 18,
       "players": 4,
       "price": 56.0,
@@ -1317,6 +1295,17 @@
       "players": 4,
       "price": null,
       "url": "https://foreupsoftware.com/index.php/booking/20662/5270#teetimes"
+    },
+    {
+      "course_key": "smithtown_landing",
+      "course": "Smithtown Landing Country Club",
+      "date": "2026-12-20",
+      "time": "12:00p",
+      "when": "2026-12-20T12:00:00",
+      "holes": 18,
+      "players": 4,
+      "price": 56.0,
+      "url": "https://smithtown-landing-country-club.book.teeitup.com"
     },
     {
       "course_key": "stonebridge",
