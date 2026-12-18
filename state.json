@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-18T13:54:20.068092-05:00",
-  "count": 137,
+  "updated": "2026-12-18T14:02:14.983007-05:00",
+  "count": 138,
   "settings": {
     "courses": [
       "bethpage",
@@ -401,7 +401,7 @@
       "time": "10:33a",
       "when": "2026-12-19T10:33:00",
       "holes": 18,
-      "players": 4,
+      "players": 3,
       "price": 60.0,
       "url": "https://foreupsoftware.com/index.php/booking/19756/2436#teetimes"
     },
@@ -1152,6 +1152,17 @@
       "players": 4,
       "price": null,
       "url": "https://foreupsoftware.com/index.php/booking/20662/5270#teetimes"
+    },
+    {
+      "course_key": "tall_grass",
+      "course": "Hominy Hill Golf Course",
+      "date": "2026-12-20",
+      "time": "10:42a",
+      "when": "2026-12-20T10:42:00",
+      "holes": 18,
+      "players": 4,
+      "price": 79.0,
+      "url": "https://foreupsoftware.com/index.php/booking/20290/3782#teetimes"
     },
     {
       "course_key": "middle_island",
