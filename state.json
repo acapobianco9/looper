@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-18T07:17:29.966222-05:00",
-  "count": 130,
+  "updated": "2026-12-18T07:29:44.313483-05:00",
+  "count": 131,
   "settings": {
     "courses": [
       "bethpage",
@@ -1361,6 +1361,17 @@
       "players": 4,
       "price": 60.0,
       "url": "https://foreupsoftware.com/index.php/booking/19756/2436#teetimes"
+    },
+    {
+      "course_key": "crab_meadow",
+      "course": "Crab Meadow Golf Course",
+      "date": "2026-12-20",
+      "time": "11:40a",
+      "when": "2026-12-20T11:40:00",
+      "holes": 18,
+      "players": 2,
+      "price": 37.0,
+      "url": "https://foreupsoftware.com/index.php/booking/21593/8314#teetimes"
     },
     {
       "course_key": "rock_hill",
