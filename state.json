@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T10:45:08.862691-05:00",
+  "updated": "2026-12-18T10:53:12.698884-05:00",
   "count": 135,
   "settings": {
     "courses": [
@@ -1187,6 +1187,17 @@
       "url": "https://middle-island-country-club.book.teeitup.golf/"
     },
     {
+      "course_key": "crab_meadow",
+      "course": "Crab Meadow Golf Course",
+      "date": "2026-12-20",
+      "time": "11:00a",
+      "when": "2026-12-20T11:00:00",
+      "holes": 18,
+      "players": 4,
+      "price": 37.0,
+      "url": "https://foreupsoftware.com/index.php/booking/21593/8314#teetimes"
+    },
+    {
       "course_key": "montauk_downs",
       "course": "Montauk Downs State Park Golf Course",
       "date": "2026-12-20",
@@ -1240,17 +1251,6 @@
       "players": 4,
       "price": 57.0,
       "url": "https://stonebridge-golf-links-and-country-club.book.teeitup.golf/"
-    },
-    {
-      "course_key": "tall_grass",
-      "course": "Hominy Hill Golf Course",
-      "date": "2026-12-20",
-      "time": "11:09a",
-      "when": "2026-12-20T11:09:00",
-      "holes": 18,
-      "players": 4,
-      "price": 79.0,
-      "url": "https://foreupsoftware.com/index.php/booking/20290/3782#teetimes"
     },
     {
       "course_key": "montauk_downs",
