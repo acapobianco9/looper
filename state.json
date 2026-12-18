@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-18T11:22:39.424198-05:00",
-  "count": 135,
+  "updated": "2026-12-18T11:30:43.764497-05:00",
+  "count": 136,
   "settings": {
     "courses": [
       "bethpage",
@@ -1053,6 +1053,17 @@
       "players": 4,
       "price": 60.0,
       "url": "https://foreupsoftware.com/index.php/booking/19756/2436#teetimes"
+    },
+    {
+      "course_key": "sunken_meadow",
+      "course": "Sunken Meadow State Park",
+      "date": "2026-12-20",
+      "time": "10:27a",
+      "when": "2026-12-20T10:27:00",
+      "holes": 18,
+      "players": 4,
+      "price": 33.0,
+      "url": "https://foreupsoftware.com/index.php/booking/19766/2437#teetimes"
     },
     {
       "course_key": "crab_meadow",
