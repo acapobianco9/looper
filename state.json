@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-19T15:52:53.189703-05:00",
-  "count": 158,
+  "updated": "2026-12-19T16:00:52.975300-05:00",
+  "count": 159,
   "settings": {
     "courses": [
       "bethpage",
@@ -767,6 +767,17 @@
       "players": 2,
       "price": 57.0,
       "url": "https://stonebridge-golf-links-and-country-club.book.teeitup.golf/"
+    },
+    {
+      "course_key": "tall_grass",
+      "course": "Hominy Hill Golf Course",
+      "date": "2026-12-20",
+      "time": "11:09a",
+      "when": "2026-12-20T11:09:00",
+      "holes": 18,
+      "players": 2,
+      "price": 79.0,
+      "url": "https://foreupsoftware.com/index.php/booking/20290/3782#teetimes"
     },
     {
       "course_key": "montauk_downs",
