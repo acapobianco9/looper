@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-19T11:12:27.295629-05:00",
-  "count": 169,
+  "updated": "2026-12-19T11:21:06.916483-05:00",
+  "count": 165,
   "settings": {
     "courses": [
       "bethpage",
@@ -46,17 +46,6 @@
       "course_key": "montauk_downs",
       "course": "Montauk Downs State Park Golf Course",
       "date": "2026-12-19",
-      "time": "11:18a",
-      "when": "2026-12-19T11:18:00",
-      "holes": 18,
-      "players": 4,
-      "price": 60.0,
-      "url": "https://foreupsoftware.com/index.php/booking/19756/2436#teetimes"
-    },
-    {
-      "course_key": "montauk_downs",
-      "course": "Montauk Downs State Park Golf Course",
-      "date": "2026-12-19",
       "time": "11:27a",
       "when": "2026-12-19T11:27:00",
       "holes": 18,
@@ -68,17 +57,6 @@
       "course_key": "middle_island",
       "course": "Middle Island Country Club",
       "date": "2026-12-19",
-      "time": "11:28a",
-      "when": "2026-12-19T11:28:00",
-      "holes": 18,
-      "players": 4,
-      "price": null,
-      "url": "https://middle-island-country-club.book.teeitup.golf/"
-    },
-    {
-      "course_key": "middle_island",
-      "course": "Middle Island Country Club",
-      "date": "2026-12-19",
       "time": "11:36a",
       "when": "2026-12-19T11:36:00",
       "holes": 18,
@@ -96,17 +74,6 @@
       "players": 4,
       "price": 60.0,
       "url": "https://foreupsoftware.com/index.php/booking/19756/2436#teetimes"
-    },
-    {
-      "course_key": "stonebridge",
-      "course": "Stonebridge Golf Links & CC (Smithtown)",
-      "date": "2026-12-19",
-      "time": "11:42a",
-      "when": "2026-12-19T11:42:00",
-      "holes": 18,
-      "players": 4,
-      "price": 57.0,
-      "url": "https://stonebridge-golf-links-and-country-club.book.teeitup.golf/"
     },
     {
       "course_key": "middle_island",
@@ -1614,17 +1581,6 @@
       "players": 4,
       "price": null,
       "url": "https://middle-island-country-club.book.teeitup.golf/"
-    },
-    {
-      "course_key": "rock_hill",
-      "course": "Rock Hill Golf & Country Club",
-      "date": "2026-12-26",
-      "time": "10:40a",
-      "when": "2026-12-26T10:40:00",
-      "holes": 18,
-      "players": 4,
-      "price": null,
-      "url": "https://foreupsoftware.com/index.php/booking/20662/5270#teetimes"
     },
     {
       "course_key": "middle_island",
