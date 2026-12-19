@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-19T15:01:01.724672-05:00",
-  "count": 162,
+  "updated": "2026-12-19T15:11:56.938473-05:00",
+  "count": 159,
   "settings": {
     "courses": [
       "bethpage",
@@ -162,17 +162,6 @@
       "players": 4,
       "price": null,
       "url": "https://middle-island-country-club.book.teeitup.golf/"
-    },
-    {
-      "course_key": "tall_grass",
-      "course": "Hominy Hill Golf Course",
-      "date": "2026-12-20",
-      "time": "8:18a",
-      "when": "2026-12-20T08:18:00",
-      "holes": 18,
-      "players": 4,
-      "price": 79.0,
-      "url": "https://foreupsoftware.com/index.php/booking/20290/3782#teetimes"
     },
     {
       "course_key": "rock_hill",
@@ -340,17 +329,6 @@
       "url": "https://foreupsoftware.com/index.php/booking/20662/5270#teetimes"
     },
     {
-      "course_key": "tall_grass",
-      "course": "Hominy Hill Golf Course",
-      "date": "2026-12-20",
-      "time": "9:12a",
-      "when": "2026-12-20T09:12:00",
-      "holes": 18,
-      "players": 2,
-      "price": 79.0,
-      "url": "https://foreupsoftware.com/index.php/booking/20290/3782#teetimes"
-    },
-    {
       "course_key": "middle_island",
       "course": "Middle Island Country Club",
       "date": "2026-12-20",
@@ -505,17 +483,6 @@
       "url": "https://middle-island-country-club.book.teeitup.golf/"
     },
     {
-      "course_key": "crab_meadow",
-      "course": "Crab Meadow Golf Course",
-      "date": "2026-12-20",
-      "time": "10:00a",
-      "when": "2026-12-20T10:00:00",
-      "holes": 18,
-      "players": 2,
-      "price": 56.0,
-      "url": "https://foreupsoftware.com/index.php/booking/21593/8314#teetimes"
-    },
-    {
       "course_key": "middle_island",
       "course": "Middle Island Country Club",
       "date": "2026-12-20",
@@ -599,7 +566,7 @@
       "time": "10:20a",
       "when": "2026-12-20T10:20:00",
       "holes": 18,
-      "players": 2,
+      "players": 3,
       "price": 56.0,
       "url": "https://foreupsoftware.com/index.php/booking/21593/8314#teetimes"
     },
