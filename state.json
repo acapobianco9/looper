@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-19T06:51:48.736799-05:00",
-  "count": 214,
+  "updated": "2026-12-19T06:59:54.501824-05:00",
+  "count": 213,
   "settings": {
     "courses": [
       "bethpage",
@@ -42,17 +42,6 @@
     }
   },
   "open": [
-    {
-      "course_key": "middle_island",
-      "course": "Middle Island Country Club",
-      "date": "2026-12-19",
-      "time": "7:12a",
-      "when": "2026-12-19T07:12:00",
-      "holes": 18,
-      "players": 2,
-      "price": null,
-      "url": "https://middle-island-country-club.book.teeitup.golf/"
-    },
     {
       "course_key": "middle_island",
       "course": "Middle Island Country Club",
