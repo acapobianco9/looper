@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T14:01:48.691595-05:00",
+  "updated": "2026-12-19T14:12:40.731672-05:00",
   "count": 161,
   "settings": {
     "courses": [
@@ -426,6 +426,17 @@
       "players": 4,
       "price": null,
       "url": "https://middle-island-country-club.book.teeitup.golf/"
+    },
+    {
+      "course_key": "tall_grass",
+      "course": "Hominy Hill Golf Course",
+      "date": "2026-12-20",
+      "time": "9:39a",
+      "when": "2026-12-20T09:39:00",
+      "holes": 18,
+      "players": 4,
+      "price": 79.0,
+      "url": "https://foreupsoftware.com/index.php/booking/20290/3782#teetimes"
     },
     {
       "course_key": "montauk_downs",
@@ -1295,17 +1306,6 @@
       "players": 4,
       "price": null,
       "url": "https://middle-island-country-club.book.teeitup.golf/"
-    },
-    {
-      "course_key": "rock_hill",
-      "course": "Rock Hill Golf & Country Club",
-      "date": "2026-12-26",
-      "time": "8:50a",
-      "when": "2026-12-26T08:50:00",
-      "holes": 18,
-      "players": 4,
-      "price": null,
-      "url": "https://foreupsoftware.com/index.php/booking/20662/5270#teetimes"
     },
     {
       "course_key": "middle_island",
