@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-19T13:38:13.967566-05:00",
-  "count": 157,
+  "updated": "2026-12-19T13:46:12.404811-05:00",
+  "count": 160,
   "settings": {
     "courses": [
       "bethpage",
@@ -472,6 +472,17 @@
       "url": "https://foreupsoftware.com/index.php/booking/20662/5270#teetimes"
     },
     {
+      "course_key": "sunken_meadow",
+      "course": "Sunken Meadow State Park",
+      "date": "2026-12-20",
+      "time": "9:51a",
+      "when": "2026-12-20T09:51:00",
+      "holes": 18,
+      "players": 4,
+      "price": 33.0,
+      "url": "https://foreupsoftware.com/index.php/booking/19766/2437#teetimes"
+    },
+    {
       "course_key": "middle_island",
       "course": "Middle Island Country Club",
       "date": "2026-12-20",
@@ -503,6 +514,17 @@
       "players": 4,
       "price": null,
       "url": "https://middle-island-country-club.book.teeitup.golf/"
+    },
+    {
+      "course_key": "tall_grass",
+      "course": "Hominy Hill Golf Course",
+      "date": "2026-12-20",
+      "time": "10:06a",
+      "when": "2026-12-20T10:06:00",
+      "holes": 18,
+      "players": 4,
+      "price": 79.0,
+      "url": "https://foreupsoftware.com/index.php/booking/20290/3782#teetimes"
     },
     {
       "course_key": "montauk_downs",
@@ -833,6 +855,17 @@
       "players": 4,
       "price": 57.0,
       "url": "https://stonebridge-golf-links-and-country-club.book.teeitup.golf/"
+    },
+    {
+      "course_key": "tall_grass",
+      "course": "Hominy Hill Golf Course",
+      "date": "2026-12-20",
+      "time": "11:18a",
+      "when": "2026-12-20T11:18:00",
+      "holes": 18,
+      "players": 4,
+      "price": 79.0,
+      "url": "https://foreupsoftware.com/index.php/booking/20290/3782#teetimes"
     },
     {
       "course_key": "montauk_downs",
