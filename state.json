@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-21T09:25:58.286464-05:00",
-  "count": 94,
+  "updated": "2026-12-21T09:34:56.565162-05:00",
+  "count": 96,
   "settings": {
     "courses": [
       "bethpage",
@@ -373,6 +373,17 @@
       "url": "https://middle-island-country-club.book.teeitup.golf/"
     },
     {
+      "course_key": "middle_island",
+      "course": "Middle Island Country Club",
+      "date": "2026-12-26",
+      "time": "11:28a",
+      "when": "2026-12-26T11:28:00",
+      "holes": 18,
+      "players": 4,
+      "price": null,
+      "url": "https://middle-island-country-club.book.teeitup.golf/"
+    },
+    {
       "course_key": "stonebridge",
       "course": "Stonebridge Golf Links & CC (Smithtown)",
       "date": "2026-12-26",
@@ -382,6 +393,17 @@
       "players": 4,
       "price": 57.0,
       "url": "https://stonebridge-golf-links-and-country-club.book.teeitup.golf/"
+    },
+    {
+      "course_key": "middle_island",
+      "course": "Middle Island Country Club",
+      "date": "2026-12-26",
+      "time": "11:36a",
+      "when": "2026-12-26T11:36:00",
+      "holes": 18,
+      "players": 4,
+      "price": null,
+      "url": "https://middle-island-country-club.book.teeitup.golf/"
     },
     {
       "course_key": "stonebridge",
