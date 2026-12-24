@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-24T11:25:37.909428-05:00",
-  "count": 108,
+  "updated": "2026-12-24T11:34:05.424082-05:00",
+  "count": 109,
   "settings": {
     "courses": [
       "bethpage",
@@ -1119,6 +1119,17 @@
       "players": 4,
       "price": 56.0,
       "url": "https://smithtown-landing-country-club.book.teeitup.com"
+    },
+    {
+      "course_key": "crab_meadow",
+      "course": "Crab Meadow Golf Course",
+      "date": "2026-12-27",
+      "time": "11:40a",
+      "when": "2026-12-27T11:40:00",
+      "holes": 18,
+      "players": 4,
+      "price": 37.0,
+      "url": "https://foreupsoftware.com/index.php/booking/21593/8314#teetimes"
     },
     {
       "course_key": "stonebridge",
