@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-24T09:25:55.937618-05:00",
-  "count": 110,
+  "updated": "2026-12-24T09:34:52.957775-05:00",
+  "count": 108,
   "settings": {
     "courses": [
       "bethpage",
@@ -978,17 +978,6 @@
       "url": "https://foreupsoftware.com/index.php/booking/19756/2436#teetimes"
     },
     {
-      "course_key": "rock_hill",
-      "course": "Rock Hill Golf & Country Club",
-      "date": "2026-12-27",
-      "time": "11:10a",
-      "when": "2026-12-27T11:10:00",
-      "holes": 18,
-      "players": 4,
-      "price": null,
-      "url": "https://foreupsoftware.com/index.php/booking/20662/5270#teetimes"
-    },
-    {
       "course_key": "middle_island",
       "course": "Middle Island Country Club",
       "date": "2026-12-27",
@@ -1163,17 +1152,6 @@
       "players": 4,
       "price": 56.0,
       "url": "https://smithtown-landing-country-club.book.teeitup.com"
-    },
-    {
-      "course_key": "rock_hill",
-      "course": "Rock Hill Golf & Country Club",
-      "date": "2026-12-27",
-      "time": "11:50a",
-      "when": "2026-12-27T11:50:00",
-      "holes": 18,
-      "players": 4,
-      "price": null,
-      "url": "https://foreupsoftware.com/index.php/booking/20662/5270#teetimes"
     },
     {
       "course_key": "stonebridge",
