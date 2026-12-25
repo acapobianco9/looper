@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-24T23:29:56.117812-05:00",
-  "count": 111,
+  "updated": "2026-12-24T23:38:46.364088-05:00",
+  "count": 110,
   "settings": {
     "courses": [
       "bethpage",
@@ -910,17 +910,6 @@
       "players": 3,
       "price": 60.0,
       "url": "https://foreupsoftware.com/index.php/booking/19756/2436#teetimes"
-    },
-    {
-      "course_key": "crab_meadow",
-      "course": "Crab Meadow Golf Course",
-      "date": "2026-12-27",
-      "time": "10:30a",
-      "when": "2026-12-27T10:30:00",
-      "holes": 18,
-      "players": 3,
-      "price": 56.0,
-      "url": "https://foreupsoftware.com/index.php/booking/21593/8314#teetimes"
     },
     {
       "course_key": "middle_island",
