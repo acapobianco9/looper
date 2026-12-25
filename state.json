@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-25T12:23:21.761884-05:00",
-  "count": 107,
+  "updated": "2026-12-25T12:31:26.687369-05:00",
+  "count": 109,
   "settings": {
     "courses": [
       "bethpage",
@@ -173,6 +173,17 @@
       "players": 4,
       "price": null,
       "url": "https://middle-island-country-club.book.teeitup.golf/"
+    },
+    {
+      "course_key": "sunken_meadow",
+      "course": "Sunken Meadow State Park",
+      "date": "2026-12-26",
+      "time": "8:57a",
+      "when": "2026-12-26T08:57:00",
+      "holes": 18,
+      "players": 4,
+      "price": 33.0,
+      "url": "https://foreupsoftware.com/index.php/booking/19766/2437#teetimes"
     },
     {
       "course_key": "middle_island",
@@ -1108,6 +1119,17 @@
       "players": 4,
       "price": 56.0,
       "url": "https://smithtown-landing-country-club.book.teeitup.com"
+    },
+    {
+      "course_key": "crab_meadow",
+      "course": "Crab Meadow Golf Course",
+      "date": "2026-12-27",
+      "time": "11:40a",
+      "when": "2026-12-27T11:40:00",
+      "holes": 18,
+      "players": 4,
+      "price": 37.0,
+      "url": "https://foreupsoftware.com/index.php/booking/21593/8314#teetimes"
     },
     {
       "course_key": "stonebridge",
