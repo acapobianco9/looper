@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-25T22:58:26.490395-05:00",
-  "count": 146,
+  "updated": "2026-12-25T23:14:14.965278-05:00",
+  "count": 143,
   "settings": {
     "courses": [
       "bethpage",
@@ -173,17 +173,6 @@
       "players": 4,
       "price": null,
       "url": "https://middle-island-country-club.book.teeitup.golf/"
-    },
-    {
-      "course_key": "sunken_meadow",
-      "course": "Sunken Meadow State Park",
-      "date": "2026-12-26",
-      "time": "8:57a",
-      "when": "2026-12-26T08:57:00",
-      "holes": 18,
-      "players": 2,
-      "price": 33.0,
-      "url": "https://foreupsoftware.com/index.php/booking/19766/2437#teetimes"
     },
     {
       "course_key": "montauk_downs",
@@ -483,17 +472,6 @@
       "url": "https://foreupsoftware.com/index.php/booking/19756/2436#teetimes"
     },
     {
-      "course_key": "sunken_meadow",
-      "course": "Sunken Meadow State Park",
-      "date": "2026-12-26",
-      "time": "11:03a",
-      "when": "2026-12-26T11:03:00",
-      "holes": 18,
-      "players": 2,
-      "price": 33.0,
-      "url": "https://foreupsoftware.com/index.php/booking/19766/2437#teetimes"
-    },
-    {
       "course_key": "middle_island",
       "course": "Middle Island Country Club",
       "date": "2026-12-26",
@@ -637,17 +615,6 @@
       "url": "https://middle-island-country-club.book.teeitup.golf/"
     },
     {
-      "course_key": "sunken_meadow",
-      "course": "Sunken Meadow State Park",
-      "date": "2026-12-26",
-      "time": "11:57a",
-      "when": "2026-12-26T11:57:00",
-      "holes": 18,
-      "players": 2,
-      "price": 33.0,
-      "url": "https://foreupsoftware.com/index.php/booking/19766/2437#teetimes"
-    },
-    {
       "course_key": "middle_island",
       "course": "Middle Island Country Club",
       "date": "2026-12-26",
@@ -665,7 +632,7 @@
       "time": "12:00p",
       "when": "2026-12-26T12:00:00",
       "holes": 18,
-      "players": 4,
+      "players": 2,
       "price": 56.0,
       "url": "https://smithtown-landing-country-club.book.teeitup.com"
     },
