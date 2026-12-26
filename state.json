@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-26T17:52:10.356216-05:00",
-  "count": 108,
+  "updated": "2026-12-26T17:59:52.509003-05:00",
+  "count": 110,
   "settings": {
     "courses": [
       "bethpage",
@@ -296,6 +296,17 @@
       "url": "https://foreupsoftware.com/index.php/booking/19756/2436#teetimes"
     },
     {
+      "course_key": "tall_grass",
+      "course": "Hominy Hill Golf Course",
+      "date": "2026-12-27",
+      "time": "10:39a",
+      "when": "2026-12-27T10:39:00",
+      "holes": 18,
+      "players": 4,
+      "price": 79.0,
+      "url": "https://foreupsoftware.com/index.php/booking/20290/3782#teetimes"
+    },
+    {
       "course_key": "middle_island",
       "course": "Middle Island Country Club",
       "date": "2026-12-27",
@@ -426,6 +437,17 @@
       "players": 4,
       "price": 56.0,
       "url": "https://smithtown-landing-country-club.book.teeitup.com"
+    },
+    {
+      "course_key": "tall_grass",
+      "course": "Hominy Hill Golf Course",
+      "date": "2026-12-27",
+      "time": "11:42a",
+      "when": "2026-12-27T11:42:00",
+      "holes": 18,
+      "players": 2,
+      "price": 79.0,
+      "url": "https://foreupsoftware.com/index.php/booking/20290/3782#teetimes"
     },
     {
       "course_key": "middle_island",
