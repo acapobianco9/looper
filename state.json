@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-27T11:05:53.980304-05:00",
-  "count": 152,
+  "updated": "2026-12-27T11:15:57.256826-05:00",
+  "count": 148,
   "settings": {
     "courses": [
       "bethpage",
@@ -46,17 +46,6 @@
       "course_key": "montauk_downs",
       "course": "Montauk Downs State Park Golf Course",
       "date": "2026-12-27",
-      "time": "11:09a",
-      "when": "2026-12-27T11:09:00",
-      "holes": 18,
-      "players": 3,
-      "price": 60.0,
-      "url": "https://foreupsoftware.com/index.php/booking/19756/2436#teetimes"
-    },
-    {
-      "course_key": "montauk_downs",
-      "course": "Montauk Downs State Park Golf Course",
-      "date": "2026-12-27",
       "time": "11:18a",
       "when": "2026-12-27T11:18:00",
       "holes": 18,
@@ -68,17 +57,6 @@
       "course_key": "middle_island",
       "course": "Middle Island Country Club",
       "date": "2026-12-27",
-      "time": "11:28a",
-      "when": "2026-12-27T11:28:00",
-      "holes": 18,
-      "players": 4,
-      "price": null,
-      "url": "https://middle-island-country-club.book.teeitup.golf/"
-    },
-    {
-      "course_key": "middle_island",
-      "course": "Middle Island Country Club",
-      "date": "2026-12-27",
       "time": "11:36a",
       "when": "2026-12-27T11:36:00",
       "holes": 18,
@@ -98,17 +76,6 @@
       "url": "https://foreupsoftware.com/index.php/booking/19756/2436#teetimes"
     },
     {
-      "course_key": "smithtown_landing",
-      "course": "Smithtown Landing Country Club",
-      "date": "2026-12-27",
-      "time": "11:36a",
-      "when": "2026-12-27T11:36:00",
-      "holes": 18,
-      "players": 2,
-      "price": 56.0,
-      "url": "https://smithtown-landing-country-club.book.teeitup.com"
-    },
-    {
       "course_key": "middle_island",
       "course": "Middle Island Country Club",
       "date": "2026-12-27",
@@ -118,17 +85,6 @@
       "players": 4,
       "price": null,
       "url": "https://middle-island-country-club.book.teeitup.golf/"
-    },
-    {
-      "course_key": "smithtown_landing",
-      "course": "Smithtown Landing Country Club",
-      "date": "2026-12-27",
-      "time": "11:44a",
-      "when": "2026-12-27T11:44:00",
-      "holes": 18,
-      "players": 2,
-      "price": 56.0,
-      "url": "https://smithtown-landing-country-club.book.teeitup.com"
     },
     {
       "course_key": "montauk_downs",
