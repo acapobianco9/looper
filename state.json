@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-27T08:17:05.399690-05:00",
-  "count": 176,
+  "updated": "2026-12-27T08:25:07.540881-05:00",
+  "count": 175,
   "settings": {
     "courses": [
       "bethpage",
@@ -42,17 +42,6 @@
     }
   },
   "open": [
-    {
-      "course_key": "montauk_downs",
-      "course": "Montauk Downs State Park Golf Course",
-      "date": "2026-12-27",
-      "time": "8:18a",
-      "when": "2026-12-27T08:18:00",
-      "holes": 18,
-      "players": 4,
-      "price": 60.0,
-      "url": "https://foreupsoftware.com/index.php/booking/19756/2436#teetimes"
-    },
     {
       "course_key": "montauk_downs",
       "course": "Montauk Downs State Park Golf Course",
