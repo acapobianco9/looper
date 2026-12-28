@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T09:26:11.211149-05:00",
+  "updated": "2026-12-28T09:34:55.504357-05:00",
   "count": 121,
   "settings": {
     "courses": [
@@ -1099,17 +1099,6 @@
       "url": "https://stonebridge-golf-links-and-country-club.book.teeitup.golf/"
     },
     {
-      "course_key": "crab_meadow",
-      "course": "Crab Meadow Golf Course",
-      "date": "2027-01-03",
-      "time": "11:20a",
-      "when": "2027-01-03T11:20:00",
-      "holes": 18,
-      "players": 4,
-      "price": 37.0,
-      "url": "https://foreupsoftware.com/index.php/booking/21593/8314#teetimes"
-    },
-    {
       "course_key": "middle_island",
       "course": "Middle Island Country Club",
       "date": "2027-01-03",
@@ -1218,6 +1207,17 @@
       "players": 4,
       "price": 56.0,
       "url": "https://smithtown-landing-country-club.book.teeitup.com"
+    },
+    {
+      "course_key": "crab_meadow",
+      "course": "Crab Meadow Golf Course",
+      "date": "2027-01-03",
+      "time": "11:40a",
+      "when": "2027-01-03T11:40:00",
+      "holes": 18,
+      "players": 4,
+      "price": 37.0,
+      "url": "https://foreupsoftware.com/index.php/booking/21593/8314#teetimes"
     },
     {
       "course_key": "rock_hill",
