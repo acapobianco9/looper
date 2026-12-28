@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-28T06:33:45.250727-05:00",
-  "count": 121,
+  "updated": "2026-12-28T06:41:23.191295-05:00",
+  "count": 122,
   "settings": {
     "courses": [
       "bethpage",
@@ -1108,6 +1108,17 @@
       "players": 4,
       "price": 57.0,
       "url": "https://stonebridge-golf-links-and-country-club.book.teeitup.golf/"
+    },
+    {
+      "course_key": "crab_meadow",
+      "course": "Crab Meadow Golf Course",
+      "date": "2027-01-03",
+      "time": "11:20a",
+      "when": "2027-01-03T11:20:00",
+      "holes": 18,
+      "players": 4,
+      "price": 37.0,
+      "url": "https://foreupsoftware.com/index.php/booking/21593/8314#teetimes"
     },
     {
       "course_key": "middle_island",
