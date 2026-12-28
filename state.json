@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-28T09:04:15.723853-05:00",
-  "count": 120,
+  "updated": "2026-12-28T09:16:28.535768-05:00",
+  "count": 121,
   "settings": {
     "courses": [
       "bethpage",
@@ -833,6 +833,17 @@
       "players": 4,
       "price": null,
       "url": "https://middle-island-country-club.book.teeitup.golf/"
+    },
+    {
+      "course_key": "crab_meadow",
+      "course": "Crab Meadow Golf Course",
+      "date": "2027-01-03",
+      "time": "9:40a",
+      "when": "2027-01-03T09:40:00",
+      "holes": 18,
+      "players": 4,
+      "price": 56.0,
+      "url": "https://foreupsoftware.com/index.php/booking/21593/8314#teetimes"
     },
     {
       "course_key": "middle_island",
