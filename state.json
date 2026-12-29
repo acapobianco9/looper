@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-29T11:09:50.922630-05:00",
-  "count": 138,
+  "updated": "2026-12-29T11:19:15.987485-05:00",
+  "count": 139,
   "settings": {
     "courses": [
       "bethpage",
@@ -668,6 +668,17 @@
       "players": 4,
       "price": 56.0,
       "url": "https://smithtown-landing-country-club.book.teeitup.com"
+    },
+    {
+      "course_key": "sunken_meadow",
+      "course": "Sunken Meadow State Park",
+      "date": "2027-01-02",
+      "time": "11:48a",
+      "when": "2027-01-02T11:48:00",
+      "holes": 18,
+      "players": 4,
+      "price": 33.0,
+      "url": "https://foreupsoftware.com/index.php/booking/19766/2437#teetimes"
     },
     {
       "course_key": "stonebridge",
