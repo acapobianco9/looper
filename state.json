@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T05:45:44.262948-05:00",
+  "updated": "2026-12-30T05:53:39.738585-05:00",
   "count": 160,
   "settings": {
     "courses": [
@@ -522,7 +522,7 @@
       "time": "11:20a",
       "when": "2027-01-02T11:20:00",
       "holes": 18,
-      "players": 2,
+      "players": 4,
       "price": 56.0,
       "url": "https://smithtown-landing-country-club.book.teeitup.com"
     },
