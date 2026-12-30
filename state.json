@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-30T10:29:05.459066-05:00",
-  "count": 161,
+  "updated": "2026-12-30T10:38:07.746628-05:00",
+  "count": 163,
   "settings": {
     "courses": [
       "bethpage",
@@ -338,6 +338,17 @@
       "players": 4,
       "price": null,
       "url": "https://middle-island-country-club.book.teeitup.golf/"
+    },
+    {
+      "course_key": "sunken_meadow",
+      "course": "Sunken Meadow State Park",
+      "date": "2027-01-02",
+      "time": "10:09a",
+      "when": "2027-01-02T10:09:00",
+      "holes": 18,
+      "players": 4,
+      "price": 33.0,
+      "url": "https://foreupsoftware.com/index.php/booking/19766/2437#teetimes"
     },
     {
       "course_key": "montauk_downs",
@@ -1251,6 +1262,17 @@
       "players": 4,
       "price": 60.0,
       "url": "https://foreupsoftware.com/index.php/booking/19756/2436#teetimes"
+    },
+    {
+      "course_key": "crab_meadow",
+      "course": "Crab Meadow Golf Course",
+      "date": "2027-01-03",
+      "time": "10:30a",
+      "when": "2027-01-03T10:30:00",
+      "holes": 18,
+      "players": 4,
+      "price": 56.0,
+      "url": "https://foreupsoftware.com/index.php/booking/21593/8314#teetimes"
     },
     {
       "course_key": "rock_hill",
