@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T18:29:10.716835-05:00",
+  "updated": "2026-12-31T18:37:22.487525-05:00",
   "count": 164,
   "settings": {
     "courses": [
@@ -1138,7 +1138,7 @@
       "time": "9:42a",
       "when": "2027-01-03T09:42:00",
       "holes": 18,
-      "players": 4,
+      "players": 2,
       "price": 33.0,
       "url": "https://foreupsoftware.com/index.php/booking/19766/2437#teetimes"
     },
@@ -1468,7 +1468,7 @@
       "time": "11:12a",
       "when": "2027-01-03T11:12:00",
       "holes": 18,
-      "players": 2,
+      "players": 4,
       "price": 33.0,
       "url": "https://foreupsoftware.com/index.php/booking/19766/2437#teetimes"
     },
