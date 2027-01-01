@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T19:01:07.652623-05:00",
+  "updated": "2026-12-31T19:34:50.089012-05:00",
   "count": 164,
   "settings": {
     "courses": [
@@ -395,17 +395,6 @@
       "url": "https://foreupsoftware.com/index.php/booking/19756/2436#teetimes"
     },
     {
-      "course_key": "sunken_meadow",
-      "course": "Sunken Meadow State Park",
-      "date": "2027-01-02",
-      "time": "10:27a",
-      "when": "2027-01-02T10:27:00",
-      "holes": 18,
-      "players": 4,
-      "price": 33.0,
-      "url": "https://foreupsoftware.com/index.php/booking/19766/2437#teetimes"
-    },
-    {
       "course_key": "middle_island",
       "course": "Middle Island Country Club",
       "date": "2027-01-02",
@@ -503,6 +492,17 @@
       "players": 4,
       "price": null,
       "url": "https://middle-island-country-club.book.teeitup.golf/"
+    },
+    {
+      "course_key": "sunken_meadow",
+      "course": "Sunken Meadow State Park",
+      "date": "2027-01-02",
+      "time": "11:12a",
+      "when": "2027-01-02T11:12:00",
+      "holes": 18,
+      "players": 4,
+      "price": 33.0,
+      "url": "https://foreupsoftware.com/index.php/booking/19766/2437#teetimes"
     },
     {
       "course_key": "stonebridge",
