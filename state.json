@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T09:12:07.553633-05:00",
+  "updated": "2027-01-01T09:20:45.284537-05:00",
   "count": 164,
   "settings": {
     "courses": [
@@ -239,6 +239,17 @@
       "players": 4,
       "price": 60.0,
       "url": "https://foreupsoftware.com/index.php/booking/19756/2436#teetimes"
+    },
+    {
+      "course_key": "sunken_meadow",
+      "course": "Sunken Meadow State Park",
+      "date": "2027-01-02",
+      "time": "9:24a",
+      "when": "2027-01-02T09:24:00",
+      "holes": 18,
+      "players": 4,
+      "price": 33.0,
+      "url": "https://foreupsoftware.com/index.php/booking/19766/2437#teetimes"
     },
     {
       "course_key": "middle_island",
@@ -1790,17 +1801,6 @@
       "players": 4,
       "price": 33.0,
       "url": "https://foreupsoftware.com/index.php/booking/19766/2437#teetimes"
-    },
-    {
-      "course_key": "crab_meadow",
-      "course": "Crab Meadow Golf Course",
-      "date": "2027-01-03",
-      "time": "12:00p",
-      "when": "2027-01-03T12:00:00",
-      "holes": 18,
-      "players": 4,
-      "price": 37.0,
-      "url": "https://foreupsoftware.com/index.php/booking/21593/8314#teetimes"
     },
     {
       "course_key": "middle_island",
