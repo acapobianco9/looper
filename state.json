@@ -1,6 +1,6 @@
 {
-  "updated": "2027-01-01T13:32:53.693310-05:00",
-  "count": 158,
+  "updated": "2027-01-01T13:41:04.100076-05:00",
+  "count": 127,
   "settings": {
     "courses": [
       "bethpage",
@@ -758,50 +758,6 @@
       "url": "https://stonebridge-golf-links-and-country-club.book.teeitup.golf/"
     },
     {
-      "course_key": "middle_island",
-      "course": "Middle Island Country Club",
-      "date": "2027-01-03",
-      "time": "8:00a",
-      "when": "2027-01-03T08:00:00",
-      "holes": 18,
-      "players": 4,
-      "price": null,
-      "url": "https://middle-island-country-club.book.teeitup.golf/"
-    },
-    {
-      "course_key": "middle_island",
-      "course": "Middle Island Country Club",
-      "date": "2027-01-03",
-      "time": "8:08a",
-      "when": "2027-01-03T08:08:00",
-      "holes": 18,
-      "players": 4,
-      "price": null,
-      "url": "https://middle-island-country-club.book.teeitup.golf/"
-    },
-    {
-      "course_key": "middle_island",
-      "course": "Middle Island Country Club",
-      "date": "2027-01-03",
-      "time": "8:16a",
-      "when": "2027-01-03T08:16:00",
-      "holes": 18,
-      "players": 4,
-      "price": null,
-      "url": "https://middle-island-country-club.book.teeitup.golf/"
-    },
-    {
-      "course_key": "middle_island",
-      "course": "Middle Island Country Club",
-      "date": "2027-01-03",
-      "time": "8:24a",
-      "when": "2027-01-03T08:24:00",
-      "holes": 18,
-      "players": 4,
-      "price": null,
-      "url": "https://middle-island-country-club.book.teeitup.golf/"
-    },
-    {
       "course_key": "rock_hill",
       "course": "Rock Hill Golf & Country Club",
       "date": "2027-01-03",
@@ -813,28 +769,6 @@
       "url": "https://foreupsoftware.com/index.php/booking/20662/5270#teetimes"
     },
     {
-      "course_key": "middle_island",
-      "course": "Middle Island Country Club",
-      "date": "2027-01-03",
-      "time": "8:32a",
-      "when": "2027-01-03T08:32:00",
-      "holes": 18,
-      "players": 4,
-      "price": null,
-      "url": "https://middle-island-country-club.book.teeitup.golf/"
-    },
-    {
-      "course_key": "middle_island",
-      "course": "Middle Island Country Club",
-      "date": "2027-01-03",
-      "time": "8:40a",
-      "when": "2027-01-03T08:40:00",
-      "holes": 18,
-      "players": 4,
-      "price": null,
-      "url": "https://middle-island-country-club.book.teeitup.golf/"
-    },
-    {
       "course_key": "rock_hill",
       "course": "Rock Hill Golf & Country Club",
       "date": "2027-01-03",
@@ -844,17 +778,6 @@
       "players": 4,
       "price": null,
       "url": "https://foreupsoftware.com/index.php/booking/20662/5270#teetimes"
-    },
-    {
-      "course_key": "middle_island",
-      "course": "Middle Island Country Club",
-      "date": "2027-01-03",
-      "time": "8:48a",
-      "when": "2027-01-03T08:48:00",
-      "holes": 18,
-      "players": 4,
-      "price": null,
-      "url": "https://middle-island-country-club.book.teeitup.golf/"
     },
     {
       "course_key": "rock_hill",
@@ -868,17 +791,6 @@
       "url": "https://foreupsoftware.com/index.php/booking/20662/5270#teetimes"
     },
     {
-      "course_key": "middle_island",
-      "course": "Middle Island Country Club",
-      "date": "2027-01-03",
-      "time": "8:56a",
-      "when": "2027-01-03T08:56:00",
-      "holes": 18,
-      "players": 4,
-      "price": null,
-      "url": "https://middle-island-country-club.book.teeitup.golf/"
-    },
-    {
       "course_key": "rock_hill",
       "course": "Rock Hill Golf & Country Club",
       "date": "2027-01-03",
@@ -888,17 +800,6 @@
       "players": 4,
       "price": null,
       "url": "https://foreupsoftware.com/index.php/booking/20662/5270#teetimes"
-    },
-    {
-      "course_key": "middle_island",
-      "course": "Middle Island Country Club",
-      "date": "2027-01-03",
-      "time": "9:04a",
-      "when": "2027-01-03T09:04:00",
-      "holes": 18,
-      "players": 4,
-      "price": null,
-      "url": "https://middle-island-country-club.book.teeitup.golf/"
     },
     {
       "course_key": "sunken_meadow",
@@ -934,17 +835,6 @@
       "url": "https://foreupsoftware.com/index.php/booking/20662/5270#teetimes"
     },
     {
-      "course_key": "middle_island",
-      "course": "Middle Island Country Club",
-      "date": "2027-01-03",
-      "time": "9:12a",
-      "when": "2027-01-03T09:12:00",
-      "holes": 18,
-      "players": 4,
-      "price": null,
-      "url": "https://middle-island-country-club.book.teeitup.golf/"
-    },
-    {
       "course_key": "montauk_downs",
       "course": "Montauk Downs State Park Golf Course",
       "date": "2027-01-03",
@@ -954,17 +844,6 @@
       "players": 4,
       "price": 60.0,
       "url": "https://foreupsoftware.com/index.php/booking/19756/2436#teetimes"
-    },
-    {
-      "course_key": "middle_island",
-      "course": "Middle Island Country Club",
-      "date": "2027-01-03",
-      "time": "9:20a",
-      "when": "2027-01-03T09:20:00",
-      "holes": 18,
-      "players": 4,
-      "price": null,
-      "url": "https://middle-island-country-club.book.teeitup.golf/"
     },
     {
       "course_key": "rock_hill",
@@ -1000,17 +879,6 @@
       "url": "https://foreupsoftware.com/index.php/booking/19766/2437#teetimes"
     },
     {
-      "course_key": "middle_island",
-      "course": "Middle Island Country Club",
-      "date": "2027-01-03",
-      "time": "9:28a",
-      "when": "2027-01-03T09:28:00",
-      "holes": 18,
-      "players": 4,
-      "price": null,
-      "url": "https://middle-island-country-club.book.teeitup.golf/"
-    },
-    {
       "course_key": "montauk_downs",
       "course": "Montauk Downs State Park Golf Course",
       "date": "2027-01-03",
@@ -1031,17 +899,6 @@
       "players": 4,
       "price": null,
       "url": "https://foreupsoftware.com/index.php/booking/20662/5270#teetimes"
-    },
-    {
-      "course_key": "middle_island",
-      "course": "Middle Island Country Club",
-      "date": "2027-01-03",
-      "time": "9:36a",
-      "when": "2027-01-03T09:36:00",
-      "holes": 18,
-      "players": 4,
-      "price": null,
-      "url": "https://middle-island-country-club.book.teeitup.golf/"
     },
     {
       "course_key": "montauk_downs",
@@ -1077,17 +934,6 @@
       "url": "https://foreupsoftware.com/index.php/booking/19766/2437#teetimes"
     },
     {
-      "course_key": "middle_island",
-      "course": "Middle Island Country Club",
-      "date": "2027-01-03",
-      "time": "9:44a",
-      "when": "2027-01-03T09:44:00",
-      "holes": 18,
-      "players": 4,
-      "price": null,
-      "url": "https://middle-island-country-club.book.teeitup.golf/"
-    },
-    {
       "course_key": "rock_hill",
       "course": "Rock Hill Golf & Country Club",
       "date": "2027-01-03",
@@ -1099,28 +945,6 @@
       "url": "https://foreupsoftware.com/index.php/booking/20662/5270#teetimes"
     },
     {
-      "course_key": "middle_island",
-      "course": "Middle Island Country Club",
-      "date": "2027-01-03",
-      "time": "9:52a",
-      "when": "2027-01-03T09:52:00",
-      "holes": 18,
-      "players": 4,
-      "price": null,
-      "url": "https://middle-island-country-club.book.teeitup.golf/"
-    },
-    {
-      "course_key": "middle_island",
-      "course": "Middle Island Country Club",
-      "date": "2027-01-03",
-      "time": "10:00a",
-      "when": "2027-01-03T10:00:00",
-      "holes": 18,
-      "players": 4,
-      "price": null,
-      "url": "https://middle-island-country-club.book.teeitup.golf/"
-    },
-    {
       "course_key": "montauk_downs",
       "course": "Montauk Downs State Park Golf Course",
       "date": "2027-01-03",
@@ -1130,17 +954,6 @@
       "players": 4,
       "price": 60.0,
       "url": "https://foreupsoftware.com/index.php/booking/19756/2436#teetimes"
-    },
-    {
-      "course_key": "middle_island",
-      "course": "Middle Island Country Club",
-      "date": "2027-01-03",
-      "time": "10:08a",
-      "when": "2027-01-03T10:08:00",
-      "holes": 18,
-      "players": 4,
-      "price": null,
-      "url": "https://middle-island-country-club.book.teeitup.golf/"
     },
     {
       "course_key": "crab_meadow",
@@ -1176,17 +989,6 @@
       "url": "https://foreupsoftware.com/index.php/booking/19756/2436#teetimes"
     },
     {
-      "course_key": "middle_island",
-      "course": "Middle Island Country Club",
-      "date": "2027-01-03",
-      "time": "10:16a",
-      "when": "2027-01-03T10:16:00",
-      "holes": 18,
-      "players": 4,
-      "price": null,
-      "url": "https://middle-island-country-club.book.teeitup.golf/"
-    },
-    {
       "course_key": "rock_hill",
       "course": "Rock Hill Golf & Country Club",
       "date": "2027-01-03",
@@ -1196,17 +998,6 @@
       "players": 4,
       "price": null,
       "url": "https://foreupsoftware.com/index.php/booking/20662/5270#teetimes"
-    },
-    {
-      "course_key": "middle_island",
-      "course": "Middle Island Country Club",
-      "date": "2027-01-03",
-      "time": "10:24a",
-      "when": "2027-01-03T10:24:00",
-      "holes": 18,
-      "players": 4,
-      "price": null,
-      "url": "https://middle-island-country-club.book.teeitup.golf/"
     },
     {
       "course_key": "montauk_downs",
@@ -1231,17 +1022,6 @@
       "url": "https://foreupsoftware.com/index.php/booking/19766/2437#teetimes"
     },
     {
-      "course_key": "middle_island",
-      "course": "Middle Island Country Club",
-      "date": "2027-01-03",
-      "time": "10:32a",
-      "when": "2027-01-03T10:32:00",
-      "holes": 18,
-      "players": 4,
-      "price": null,
-      "url": "https://middle-island-country-club.book.teeitup.golf/"
-    },
-    {
       "course_key": "montauk_downs",
       "course": "Montauk Downs State Park Golf Course",
       "date": "2027-01-03",
@@ -1264,17 +1044,6 @@
       "url": "https://foreupsoftware.com/index.php/booking/21593/8314#teetimes"
     },
     {
-      "course_key": "middle_island",
-      "course": "Middle Island Country Club",
-      "date": "2027-01-03",
-      "time": "10:40a",
-      "when": "2027-01-03T10:40:00",
-      "holes": 18,
-      "players": 4,
-      "price": null,
-      "url": "https://middle-island-country-club.book.teeitup.golf/"
-    },
-    {
       "course_key": "rock_hill",
       "course": "Rock Hill Golf & Country Club",
       "date": "2027-01-03",
@@ -1286,17 +1055,6 @@
       "url": "https://foreupsoftware.com/index.php/booking/20662/5270#teetimes"
     },
     {
-      "course_key": "middle_island",
-      "course": "Middle Island Country Club",
-      "date": "2027-01-03",
-      "time": "10:48a",
-      "when": "2027-01-03T10:48:00",
-      "holes": 18,
-      "players": 4,
-      "price": null,
-      "url": "https://middle-island-country-club.book.teeitup.golf/"
-    },
-    {
       "course_key": "rock_hill",
       "course": "Rock Hill Golf & Country Club",
       "date": "2027-01-03",
@@ -1306,17 +1064,6 @@
       "players": 4,
       "price": null,
       "url": "https://foreupsoftware.com/index.php/booking/20662/5270#teetimes"
-    },
-    {
-      "course_key": "middle_island",
-      "course": "Middle Island Country Club",
-      "date": "2027-01-03",
-      "time": "10:56a",
-      "when": "2027-01-03T10:56:00",
-      "holes": 18,
-      "players": 4,
-      "price": null,
-      "url": "https://middle-island-country-club.book.teeitup.golf/"
     },
     {
       "course_key": "montauk_downs",
@@ -1339,17 +1086,6 @@
       "players": 4,
       "price": null,
       "url": "https://foreupsoftware.com/index.php/booking/20662/5270#teetimes"
-    },
-    {
-      "course_key": "middle_island",
-      "course": "Middle Island Country Club",
-      "date": "2027-01-03",
-      "time": "11:04a",
-      "when": "2027-01-03T11:04:00",
-      "holes": 18,
-      "players": 4,
-      "price": null,
-      "url": "https://middle-island-country-club.book.teeitup.golf/"
     },
     {
       "course_key": "montauk_downs",
@@ -1372,17 +1108,6 @@
       "players": 4,
       "price": null,
       "url": "https://foreupsoftware.com/index.php/booking/20662/5270#teetimes"
-    },
-    {
-      "course_key": "middle_island",
-      "course": "Middle Island Country Club",
-      "date": "2027-01-03",
-      "time": "11:12a",
-      "when": "2027-01-03T11:12:00",
-      "holes": 18,
-      "players": 4,
-      "price": null,
-      "url": "https://middle-island-country-club.book.teeitup.golf/"
     },
     {
       "course_key": "smithtown_landing",
@@ -1440,17 +1165,6 @@
       "url": "https://foreupsoftware.com/index.php/booking/21593/8314#teetimes"
     },
     {
-      "course_key": "middle_island",
-      "course": "Middle Island Country Club",
-      "date": "2027-01-03",
-      "time": "11:20a",
-      "when": "2027-01-03T11:20:00",
-      "holes": 18,
-      "players": 4,
-      "price": null,
-      "url": "https://middle-island-country-club.book.teeitup.golf/"
-    },
-    {
       "course_key": "rock_hill",
       "course": "Rock Hill Golf & Country Club",
       "date": "2027-01-03",
@@ -1495,17 +1209,6 @@
       "url": "https://foreupsoftware.com/index.php/booking/19756/2436#teetimes"
     },
     {
-      "course_key": "middle_island",
-      "course": "Middle Island Country Club",
-      "date": "2027-01-03",
-      "time": "11:28a",
-      "when": "2027-01-03T11:28:00",
-      "holes": 18,
-      "players": 4,
-      "price": null,
-      "url": "https://middle-island-country-club.book.teeitup.golf/"
-    },
-    {
       "course_key": "smithtown_landing",
       "course": "Smithtown Landing Country Club",
       "date": "2027-01-03",
@@ -1548,17 +1251,6 @@
       "players": 4,
       "price": 57.0,
       "url": "https://stonebridge-golf-links-and-country-club.book.teeitup.golf/"
-    },
-    {
-      "course_key": "middle_island",
-      "course": "Middle Island Country Club",
-      "date": "2027-01-03",
-      "time": "11:36a",
-      "when": "2027-01-03T11:36:00",
-      "holes": 18,
-      "players": 4,
-      "price": null,
-      "url": "https://middle-island-country-club.book.teeitup.golf/"
     },
     {
       "course_key": "montauk_downs",
@@ -1627,17 +1319,6 @@
       "url": "https://stonebridge-golf-links-and-country-club.book.teeitup.golf/"
     },
     {
-      "course_key": "middle_island",
-      "course": "Middle Island Country Club",
-      "date": "2027-01-03",
-      "time": "11:44a",
-      "when": "2027-01-03T11:44:00",
-      "holes": 18,
-      "players": 4,
-      "price": null,
-      "url": "https://middle-island-country-club.book.teeitup.golf/"
-    },
-    {
       "course_key": "smithtown_landing",
       "course": "Smithtown Landing Country Club",
       "date": "2027-01-03",
@@ -1693,17 +1374,6 @@
       "url": "https://stonebridge-golf-links-and-country-club.book.teeitup.golf/"
     },
     {
-      "course_key": "middle_island",
-      "course": "Middle Island Country Club",
-      "date": "2027-01-03",
-      "time": "11:52a",
-      "when": "2027-01-03T11:52:00",
-      "holes": 18,
-      "players": 4,
-      "price": null,
-      "url": "https://middle-island-country-club.book.teeitup.golf/"
-    },
-    {
       "course_key": "smithtown_landing",
       "course": "Smithtown Landing Country Club",
       "date": "2027-01-03",
@@ -1735,17 +1405,6 @@
       "players": 4,
       "price": 37.0,
       "url": "https://foreupsoftware.com/index.php/booking/21593/8314#teetimes"
-    },
-    {
-      "course_key": "middle_island",
-      "course": "Middle Island Country Club",
-      "date": "2027-01-03",
-      "time": "12:00p",
-      "when": "2027-01-03T12:00:00",
-      "holes": 18,
-      "players": 4,
-      "price": null,
-      "url": "https://middle-island-country-club.book.teeitup.golf/"
     },
     {
       "course_key": "rock_hill",
