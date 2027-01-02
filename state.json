@@ -1,6 +1,6 @@
 {
-  "updated": "2027-01-02T10:19:16.825668-05:00",
-  "count": 180,
+  "updated": "2027-01-02T10:26:49.412255-05:00",
+  "count": 177,
   "settings": {
     "courses": [
       "bethpage",
@@ -42,17 +42,6 @@
     }
   },
   "open": [
-    {
-      "course_key": "montauk_downs",
-      "course": "Montauk Downs State Park Golf Course",
-      "date": "2027-01-02",
-      "time": "10:24a",
-      "when": "2027-01-02T10:24:00",
-      "holes": 18,
-      "players": 4,
-      "price": 60.0,
-      "url": "https://foreupsoftware.com/index.php/booking/19756/2436#teetimes"
-    },
     {
       "course_key": "montauk_downs",
       "course": "Montauk Downs State Park Golf Course",
@@ -228,17 +217,6 @@
       "players": 4,
       "price": 60.0,
       "url": "https://foreupsoftware.com/index.php/booking/19756/2436#teetimes"
-    },
-    {
-      "course_key": "sunken_meadow",
-      "course": "Sunken Meadow State Park",
-      "date": "2027-01-02",
-      "time": "11:48a",
-      "when": "2027-01-02T11:48:00",
-      "holes": 18,
-      "players": 4,
-      "price": 33.0,
-      "url": "https://foreupsoftware.com/index.php/booking/19766/2437#teetimes"
     },
     {
       "course_key": "smithtown_landing",
@@ -1702,17 +1680,6 @@
       "players": 4,
       "price": null,
       "url": "https://middle-island-country-club.book.teeitup.golf/"
-    },
-    {
-      "course_key": "rock_hill",
-      "course": "Rock Hill Golf & Country Club",
-      "date": "2027-01-09",
-      "time": "10:18a",
-      "when": "2027-01-09T10:18:00",
-      "holes": 18,
-      "players": 4,
-      "price": null,
-      "url": "https://foreupsoftware.com/index.php/booking/20662/5270#teetimes"
     },
     {
       "course_key": "middle_island",
