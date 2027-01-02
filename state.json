@@ -1,6 +1,6 @@
 {
-  "updated": "2027-01-02T08:43:58.019294-05:00",
-  "count": 217,
+  "updated": "2027-01-02T08:51:47.350286-05:00",
+  "count": 216,
   "settings": {
     "courses": [
       "bethpage",
@@ -42,17 +42,6 @@
     }
   },
   "open": [
-    {
-      "course_key": "middle_island",
-      "course": "Middle Island Country Club",
-      "date": "2027-01-02",
-      "time": "9:04a",
-      "when": "2027-01-02T09:04:00",
-      "holes": 18,
-      "players": 4,
-      "price": null,
-      "url": "https://middle-island-country-club.book.teeitup.golf/"
-    },
     {
       "course_key": "middle_island",
       "course": "Middle Island Country Club",
@@ -511,7 +500,7 @@
       "time": "11:33a",
       "when": "2027-01-02T11:33:00",
       "holes": 18,
-      "players": 4,
+      "players": 2,
       "price": 57.0,
       "url": "https://stonebridge-golf-links-and-country-club.book.teeitup.golf/"
     },
