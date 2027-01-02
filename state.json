@@ -1,6 +1,6 @@
 {
-  "updated": "2027-01-02T02:00:18.662557-05:00",
-  "count": 228,
+  "updated": "2027-01-02T02:12:35.116817-05:00",
+  "count": 221,
   "settings": {
     "courses": [
       "bethpage",
@@ -1429,17 +1429,6 @@
       "url": "https://middle-island-country-club.book.teeitup.golf/"
     },
     {
-      "course_key": "smithtown_landing",
-      "course": "Smithtown Landing Country Club",
-      "date": "2027-01-03",
-      "time": "11:12a",
-      "when": "2027-01-03T11:12:00",
-      "holes": 18,
-      "players": 4,
-      "price": 56.0,
-      "url": "https://smithtown-landing-country-club.book.teeitup.com"
-    },
-    {
       "course_key": "sunken_meadow",
       "course": "Sunken Meadow State Park",
       "date": "2027-01-03",
@@ -1506,17 +1495,6 @@
       "url": "https://foreupsoftware.com/index.php/booking/20662/5270#teetimes"
     },
     {
-      "course_key": "smithtown_landing",
-      "course": "Smithtown Landing Country Club",
-      "date": "2027-01-03",
-      "time": "11:20a",
-      "when": "2027-01-03T11:20:00",
-      "holes": 18,
-      "players": 4,
-      "price": 56.0,
-      "url": "https://smithtown-landing-country-club.book.teeitup.com"
-    },
-    {
       "course_key": "stonebridge",
       "course": "Stonebridge Golf Links & CC (Smithtown)",
       "date": "2027-01-03",
@@ -1548,17 +1526,6 @@
       "players": 4,
       "price": null,
       "url": "https://middle-island-country-club.book.teeitup.golf/"
-    },
-    {
-      "course_key": "smithtown_landing",
-      "course": "Smithtown Landing Country Club",
-      "date": "2027-01-03",
-      "time": "11:28a",
-      "when": "2027-01-03T11:28:00",
-      "holes": 18,
-      "players": 4,
-      "price": 56.0,
-      "url": "https://smithtown-landing-country-club.book.teeitup.com"
     },
     {
       "course_key": "rock_hill",
@@ -1616,17 +1583,6 @@
       "url": "https://foreupsoftware.com/index.php/booking/19756/2436#teetimes"
     },
     {
-      "course_key": "smithtown_landing",
-      "course": "Smithtown Landing Country Club",
-      "date": "2027-01-03",
-      "time": "11:36a",
-      "when": "2027-01-03T11:36:00",
-      "holes": 18,
-      "players": 4,
-      "price": 56.0,
-      "url": "https://smithtown-landing-country-club.book.teeitup.com"
-    },
-    {
       "course_key": "sunken_meadow",
       "course": "Sunken Meadow State Park",
       "date": "2027-01-03",
@@ -1680,17 +1636,6 @@
       "players": 4,
       "price": null,
       "url": "https://middle-island-country-club.book.teeitup.golf/"
-    },
-    {
-      "course_key": "smithtown_landing",
-      "course": "Smithtown Landing Country Club",
-      "date": "2027-01-03",
-      "time": "11:44a",
-      "when": "2027-01-03T11:44:00",
-      "holes": 18,
-      "players": 4,
-      "price": 56.0,
-      "url": "https://smithtown-landing-country-club.book.teeitup.com"
     },
     {
       "course_key": "sunken_meadow",
@@ -1748,17 +1693,6 @@
       "url": "https://middle-island-country-club.book.teeitup.golf/"
     },
     {
-      "course_key": "smithtown_landing",
-      "course": "Smithtown Landing Country Club",
-      "date": "2027-01-03",
-      "time": "11:52a",
-      "when": "2027-01-03T11:52:00",
-      "holes": 18,
-      "players": 4,
-      "price": 56.0,
-      "url": "https://smithtown-landing-country-club.book.teeitup.com"
-    },
-    {
       "course_key": "sunken_meadow",
       "course": "Sunken Meadow State Park",
       "date": "2027-01-03",
@@ -1801,17 +1735,6 @@
       "players": 4,
       "price": null,
       "url": "https://foreupsoftware.com/index.php/booking/20662/5270#teetimes"
-    },
-    {
-      "course_key": "smithtown_landing",
-      "course": "Smithtown Landing Country Club",
-      "date": "2027-01-03",
-      "time": "12:00p",
-      "when": "2027-01-03T12:00:00",
-      "holes": 18,
-      "players": 4,
-      "price": 56.0,
-      "url": "https://smithtown-landing-country-club.book.teeitup.com"
     },
     {
       "course_key": "stonebridge",
